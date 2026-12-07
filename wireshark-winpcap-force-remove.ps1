@@ -4,7 +4,7 @@ Removes Wireshark and WinPcap installations from Windows to remediate
 vulnerabilities associated with outdated or unsupported software.
 
 .NOTES
-Author          : Josh Madakor
+Author          : James Wood
 Date Created    : 2026-08-15
 Last Modified   : 2026-08-26
 Version         : 1.1
@@ -18,7 +18,7 @@ Target Software : Wireshark
 
 .TESTED ON
 Date(s) Tested  : 2026-08-26
-Tested By       : Ken Bañanola
+Tested By       : James Wood
 Systems Tested  : Windows Server 2025
 PowerShell Ver. : Not documented
 
